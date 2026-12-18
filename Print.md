@@ -1,5 +1,5 @@
 # print
-tìm string 'current identity is'
+tìm string `current identity is`
 Xref đầu ta compile string và được 
 ```C
   sub_141DA7620();
