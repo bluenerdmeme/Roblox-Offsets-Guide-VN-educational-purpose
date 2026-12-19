@@ -18,6 +18,6 @@ const char *__fastcall sub_141ACDED0(int a1)
 ```
 từ các số sau case ta dùng máy tính để đổi `dec` sang `hex` (casio hoặc là calculator trên máy =)))
 giả sử ta có `case 10:` thì ta đổi từ `dec` sang `hex` sẽ là `A`
-[https://github.com/bluenerdmeme/Roblox-Offsets-Guide-VN-educational-purpose/blob/main/reflectionstype.png?raw=true](https://raw.githubusercontent.com/bluenerdmeme/Roblox-Offsets-Guide-VN-educational-purpose/refs/heads/main/reflectionstype.png)
+https://raw.githubusercontent.com/bluenerdmeme/Roblox-Offsets-Guide-VN-educational-purpose/refs/heads/main/reflectionstype.png
 vậy offsets sẽ là `0xA`
 (nếu lười quá ném AI bảo nó đổi cũng được =)))))
