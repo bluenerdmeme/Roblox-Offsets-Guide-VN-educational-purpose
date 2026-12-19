@@ -16,4 +16,5 @@ decode ( đọc từ storage ra value)
   VMValue4 : V = S + this        (store: S = V - this)
 ```
 
-và mấy og làm dumper đừng hardcoded nhé nó mà update là sai tùm lum hết
+và mấy og làm dumper đừng hardcoded nhé nó mà update là sai tùm lum hết =))
+( và enc docs là  cho version-c1f9d027352b4852)
