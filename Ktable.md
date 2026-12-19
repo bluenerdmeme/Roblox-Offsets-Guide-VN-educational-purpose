@@ -1,6 +1,6 @@
 # Ktable
 Tìm string `
-Trying to call method on object of type: %s with incorrect arguments
+Trying to call method on object of type:
 `
 ở xref đầu ta decompile string trên kéo xuống dưới ta được:
 ```c
