@@ -10,7 +10,7 @@ Offsets guide by `UMI executor` developers
 ### 1.các ông cần IDA Pro 9.4>
 ### 2.các ông cần file Roblox đã được decrypt (bin,i64 hoặc exe)
 
-## bắt đầu làm quen"
+## bắt đầu làm quen
 ### các ông mở IDA và cho vào file Roblox đã được decrypt sau đó bấm `shift` + `f12` để mở tab list string
 ### phím `ctrl` + `f` để  tìm string
 ### phím tab để decompile
