@@ -1,3 +1,4 @@
+# CastArgs
 Ta tìm string `Argument %d missing or nil`
 Xref đầu và compile string đó và kéo lên trên top ta được
 ```c
