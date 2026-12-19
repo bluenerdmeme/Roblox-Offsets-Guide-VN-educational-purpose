@@ -1,4 +1,5 @@
-# Big note 🤯 : mấy ông nhớ dựa vào readme.md nhé
+# Big note 🤯 : mấy ông nhớ dựa vào readme.md nhé và 1-6 nó từ luau_load
+# 3 cái cuối thì k store từ luau_load nên ta sẽ dùng cách khác chính là mò từ luaF_newproto (sub_25518F0) rồi soi luaF_freeproto
 
 
 # 1. PROTO_SOURCE_ENC
@@ -77,7 +78,7 @@ kéo xuống dưới nữa:
 => Proto + 0x78 = locvars (size ở +0x9C)
    S = V + this -> PROTO_LOCVARS_ENC = VMValue1
 
-# 6. PROTO_UPVALUES_ENC ( cái cuối)
+# 6. PROTO_UPVALUES_ENC
 ngay dưới locvars ta:
 ```asm
   24e976d: lea rbx, [r15+88h]
