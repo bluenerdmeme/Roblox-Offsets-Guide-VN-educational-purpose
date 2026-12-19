@@ -4,3 +4,4 @@ Bản Roblox được tham khảo là`ver-43c2aca1168645f1`
 
 Các nguồn tư liệu tham khảo từ https://github.com/lordnikky/Roblox-Offset-Guides-for-educational-purposes
 của @PaperNikky
+Offsets guide by UMI executor developers
