@@ -1,5 +1,7 @@
 # Ktable
-Tìm string `Trying to call method on object of type: ``%s`` with incorrect arguments`
+Tìm string `
+Trying to call method on object of type: %s with incorrect arguments
+`
 ở xref đầu ta decompile string trên kéo xuống dưới ta được:
 ```c
   if ( v3 == -24 )
