@@ -15,3 +15,5 @@ decode ( đọc từ storage ra value)
   VMValue3 : V = S ^ this        (store: S = V ^ this)
   VMValue4 : V = S + this        (store: S = V - this)
 ```
+
+và mấy og làm dumper đừng hardcoded nhé nó mà update là sai tùm lum hết
