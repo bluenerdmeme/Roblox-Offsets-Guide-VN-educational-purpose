@@ -6,7 +6,7 @@ ta tìm string `%s%.*s` xref đầu và compile string ta có:
         {
           do
           {
-            v218 = *v217 & 0xFFFFFF00 | (unsigned __int8)byte_77E8920[(_QWORD)_ImageBase + (unsigned __int8)*v217];
+            v218 = *v217 & 0xFFFFFF00 | (unsigned __int8)byte_77E8920[(_QWORD)_ImageBase + (unsigned __int8)*v217];  <- this line the byte is the # OpcodeLookupTable
             *v217 = v218;
             v217 += (int)sub_24E4350((unsigned __int8)byte_77EBEA0[(_QWORD)_ImageBase + (unsigned __int8)v218]);
           }
@@ -16,4 +16,4 @@ ta tìm string `%s%.*s` xref đầu và compile string ta có:
         }
 
 ```
-vậy `byte_1477E8940` là offsets (bỏ `byte_14`)
+vậy `byte_77E8920` là offsets (bỏ `byte_14`)
